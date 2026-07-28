@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contagem de numeros</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header><h1>Exercicio</h1></header>
+    <section>
+        <div id="botao">
+            <p>Inicio: <input type ='number' name="ini" id="ini"></p> <!--Importante usar paragrafos para que cada um fique debaixo do outro-->
+            <p>Fim: <input type = 'number' name="fim" id="fim"></p>
+            <p>Passo:<input type = 'number' name="pass" id="pass"></p>
+
+            <input type="button" value="contar" onclick="contar()">
+        </div>
+        <div>
+            <p id = 'textcont'>preencha os campos acima:</p>
+            <p id="contagem"></p>
+        </div>
+    </section>
+    <footer>&copy;CursoemVideo</footer>
+    <script src="scrypt.js"></script>
+</body>
+</html>
